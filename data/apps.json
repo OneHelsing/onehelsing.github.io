@@ -323,34 +323,34 @@
     "privacy": true,
     "en": {
       "name": "Treasure Master: Dig & Run",
-      "tagline": "Grandpa's treasure notebook, a map and a shovel. Mind the sergeant.",
+      "tagline": "Wordless treasure maps, a shovel and a sergeant on patrol.",
       "category": "Puzzle",
       "description": [
-        "Grandpa left a notebook full of torn maps and riddles. Follow his trail across Cappadocia: read the note, count the steps, tap the map and your grandchild walks there and digs. The detector beeps faster near the chest; it never says \"here\".",
-        "Night digs with a lantern and a patrol on its rounds, a hardware store and a barn, a crew that acts on its own, a one-eyed rival, map pieces that open the big mysteries, a daily treasure and race codes for friends. Six languages, free and offline."
+        "Every mystery is a treasure map, and not one of them uses words: just symbols, footprints, Morse dots and Roman numerals. Read the map, step into the land with the joystick, count your paces and dig. The detector beeps faster near the chest; it never says \"here\".",
+        "Maps on old paper, leather, cloth, copper plate and stone rubbings get harder as you go: rotated maps, faded marks, fake X's. Night digs with a patrol's lantern, chases and diving into bushes, a hardware store and a barn, a crew that acts on its own, a one-eyed rival, a daily treasure and race codes for friends. Six languages, free and offline."
       ],
       "features": [
-        "30+ hand-drawn mysteries that grow from step counting to Morse and coordinates",
-        "Night digs, patrol, hiding; caught by the sergeant? Run, call the mayor, pay for tea or surrender",
-        "Tools, barn and a 4-slot bag; a crew that whistles, breaks rocks and carries the light",
-        "Daily treasure for everyone and race codes to share with a friend",
-        "A museum of real artifacts with short true notes; no account, no server"
+        "30+ wordless treasure maps that grow from pacing to ciphers, Morse and coordinates",
+        "Sprint or sneak with the joystick; the metal detector beeps faster near the chest",
+        "Night digs: stay out of the lantern beam, outrun the sergeant or dive into a bush",
+        "Tools, barn and a crew that whistles, breaks rocks and carries the light",
+        "Daily treasure for everyone, race codes for friends and a museum of real finds"
       ]
     },
     "tr": {
       "name": "Define Ustası: Kaz & Kaç",
-      "tagline": "Dedemin define defteri, bir harita, bir kürek. Jandarmaya dikkat.",
+      "tagline": "Yazısız define haritaları, bir kürek ve devriyedeki jandarma.",
       "category": "Bulmaca",
       "description": [
-        "Dedenin defteri yırtık haritalar ve bilmecelerle dolu. İzini Kapadokya'da sür: notu oku, adımları say, haritaya dokun; torun oraya yürür ve kazar. Dedektör sandığa yaklaştıkça hızlanır, ama \"burası\" demez.",
-        "Fenerle gece kazısı ve rotasında dönen devriye, nalbur ve ahır, işini kendi yapan ekip, tek gözlü rakip, büyük gizemleri açan harita parçaları, günlük define ve arkadaşla yarış kodu. Altı dil, ücretsiz, internetsiz."
+        "Her gizem bir define haritası ve hiçbirinde tek cümle yok: semboller, ayak izleri, Mors noktaları, Roma rakamları. Haritayı çöz, joystick'le araziye in, adımlarını say ve kaz. Dedektör sandığa yaklaştıkça hızlanır, ama \"burası\" demez.",
+        "Eski kâğıt, deri, bez, bakır levha ve taş kabartma haritalar ilerledikçe zorlaşır: dönen haritalar, silik işaretler, sahte çarpılar. Fenerli devriyeyle gece kazısı, kovalamaca ve çalıya dalış, nalbur ve ahır, işini kendi yapan ekip, tek gözlü rakip, günlük define ve arkadaşla yarış kodu. Altı dil, ücretsiz, internetsiz."
       ],
       "features": [
-        "Adım saymaktan Mors'a ve koordinata büyüyen 30+ el çizimi gizem",
-        "Gece kazısı, devriye, saklanma; komutana yakalandın mı? Kaç, muhtarı ara, çay parası öde ya da teslim ol",
-        "Aletler, ahır ve 4 yuvalı çanta; ıslık çalan, taş kıran, fener taşıyan ekip",
-        "Herkese aynı günlük define ve arkadaşa gönderilen yarış kodu",
-        "Kısa gerçek notlarıyla eser müzesi; hesap yok, sunucu yok"
+        "Adım saymaktan şifreye, Mors'a ve koordinata büyüyen 30+ yazısız define haritası",
+        "Joystick'le koş ya da sinsi yürü; dedektör sandığa yaklaştıkça hızlanır",
+        "Gece kazısı: fener ışığından uzak dur, komutandan kaç ya da çalıya dal",
+        "Aletler, ahır ve ıslık çalan, taş kıran, fener taşıyan ekip",
+        "Herkese aynı günlük define, arkadaşa yarış kodu ve gerçek eserlerle müze"
       ]
     }
   },
